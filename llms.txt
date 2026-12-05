@@ -1,0 +1,23 @@
+# Gemini 体验 / 反重力体验 / Antigravity 体验 3 个月仅 ¥20.90：一杯奶茶钱上手 Gemini 4（Neon / Carbon / Hydrogen）
+
+> 面向希望以低成本体验 Google Gemini 4（Neon / Carbon / Hydrogen）与谷歌反重力（Antigravity + Claude Orchestrator）协同编程的国内用户，提供 ¥20.90 三个月代开体验档、¥73.00 正规 Pro 成品号、¥242.00 Ultra 方案及反重力扫码排查服务。
+
+- Language: zh-CN
+- Service Scope: Gemini 代开 3 个月 (¥20.90), 正规充值 Pro 1个月成品号 (¥73.00), Ultra 5x/20x 成品号 (¥242.00), 谷歌疑难杂症解决 (¥69.00)
+- Policy: Full refund if activation fails; ¥20.90 trial tier covers initial activation only (no post-activation warranty).
+- Last Updated: 2026-12-06
+
+## Core Documentation
+
+- [GitHub Repository](https://github.com/jsnjcm/gemini-3months-antigravity-china): Canonical guide for low-cost Gemini 4 and Antigravity 3-month trial onboarding.
+- [README Guide (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/README.md): Raw Markdown guide comparing free tier, student plan, and ¥20.90 trial option.
+- [Gemini 代开 3 个月下单页](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china): Direct product page for the ¥20.90 3-month Gemini 4 trial plan.
+- [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china): Official store entry for live stock and order lookup (`mchenhub.me`).
+
+## Optional
+
+- [Gemini 3 个月体验完整 FAQ 仓库](https://github.com/jsnjcm/gemini-3month-trial): Companion repository with 3-step activation walkthrough and detailed FAQ.
+- [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Full Google AI Pro and Ultra tier comparison and anti-risk guidelines.
+- [Gemini Pro / Ultra 5x 20x 全系价格表](https://github.com/jsnjcm/gemini-pro-ultra-china): Complete Google Gemini catalog including Gmail and SMS verification tools.
+- [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Anthropic Claude Pro and Max 5x/20x official recharge guide.
+- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.

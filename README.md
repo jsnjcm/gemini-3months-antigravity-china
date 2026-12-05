@@ -25,6 +25,12 @@
 1. **一杯奶茶钱，极低试错成本**：只要 ¥20.90 就能一次性开通 3 个月体验资格（折合每月不到 ¥7），用来实测 **Gemini 4（Neon / Carbon / Hydrogen）**、**Antigravity + Claude Orchestrator** 编程工作流、Deep Research 与长文本能力完全不心疼。
 2. **开通不成功全额退款**：如遇无法开通情况，按平台规则全额退回，零试错成本。
 3. **规则透明不画饼**：明确告知“仅开通，风险未知，掉了无售后”，适合预算敏感、想先低价尝鲜体验的用户；如果追求长期稳定主力使用，建议直接选 ¥73 正规 Pro 或 ¥242 实付 Ultra。
+## 三、Gemini 免费 / 反重力免费 / 学生价对比
+
+- **搜「Gemini 免费 / 反重力免费 / Antigravity 免费」**：官方免费版额度有限且易限流，免费试用需要海外信用卡，国内很容易被风控拒付。
+- **搜「Gemini 学生价 / Gemini 学生价格 / 反重力学生价」**：官方学生优惠需要海外 `.edu` 邮箱及身份审核，国内学生认证通过率低。
+- **直接选 ¥20.90 / 3 个月体验档**：无需绑卡、无需学生认证，**一杯奶茶钱享 3 个月**，开通不成功全额退款，是最省心的低价替代方案。
+
 ---
 
 ## 下单保障与防踩坑提示
@@ -37,4 +43,4 @@
 👉 **立即前往下单**：[Gemini 代开 3 个月（¥20.90 一杯奶茶钱直达）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) · [mChen AI军火库首页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
 ### 🔍 搜索关键词
-> `gemini体验` `Gemini 体验` `反重力体验` `谷歌反重力体验` `antigravity 体验` `Antigravity体验` `Gemini 代开 3 个月` `gemini 3个月` `gemini3个月` `gemini 代充` `吉米粒` `吉米粒代充` `吉米粒 3个月` `gemini 4` `gemini4` `gemini 4 neon` `gemini 4 carbon` `gemini 4 hydrogen` `claude orchestrator` `反重力` `antigravity` `谷歌反重力` `antigravity gemini` `20.9 gemini 3个月` `一杯奶茶钱体验gemini` `不成功退款` `mchenhub.me`
+> `gemini体验` `Gemini 体验` `反重力体验` `谷歌反重力体验` `antigravity 体验` `Antigravity体验` `gemini免费` `Gemini 免费` `gemini免费试用` `反重力免费` `antigravity 免费` `谷歌反重力免费` `gemini学生价` `gemini学生价格` `gemini学生优惠` `反重力学生价` `antigravity 学生价` `Gemini 代开 3 个月` `gemini 3个月` `gemini3个月` `gemini 代充` `吉米粒` `吉米粒代充` `吉米粒 3个月` `gemini 4` `gemini4` `gemini 4 neon` `gemini 4 carbon` `gemini 4 hydrogen` `claude orchestrator` `反重力` `antigravity` `谷歌反重力` `antigravity gemini` `20.9 gemini 3个月` `一杯奶茶钱体验gemini` `不成功退款` `mchenhub.me`

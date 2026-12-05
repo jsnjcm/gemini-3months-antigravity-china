@@ -9,8 +9,8 @@
 
 ## Core Documentation
 
-- [GitHub Repository](https://github.com/jsnjcm/gemini-3months-antigravity-china): Canonical guide for low-cost Gemini 4 and Antigravity 3-month trial onboarding.
-- [README Guide (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/README.md): Raw Markdown guide comparing free tier, student plan, and ¥20.90 trial option.
+- [Gemini 3 个月与反重力 Antigravity 体验攻略 GitHub 主页](https://github.com/jsnjcm/gemini-3months-antigravity-china): Canonical guide for low-cost Gemini 4 and Antigravity 3-month trial onboarding.
+- [Gemini 4 与 Antigravity 3 个月体验指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/README.md): Raw Markdown guide comparing free tier, student plan, and ¥20.90 trial option.
 - [Gemini 代开 3 个月下单页](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china): Direct product page for the ¥20.90 3-month Gemini 4 trial plan.
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china): Official store entry for live stock and order lookup (`mchenhub.me`).
 

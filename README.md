@@ -10,15 +10,15 @@
 
 | 商品名称 | 参考价 | 交付方式 | 说明与注意事项 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| 🌟 Gemini 代开 3 个月 | **¥20.90** | 自动发货 | **3 个月一杯奶茶钱**，可用 **Gemini 4（Neon / Carbon / Hydrogen）**，性价比尝鲜与试错首选；**开通不成功退款**；注意：活动低价体验款，**仅负责开通，后续风险未知，掉了无售后** | [立即下单](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) |
+| 🌟 Gemini 代开 3 个月 | **¥20.90** | 自动发货 | **3 个月一杯奶茶钱**，可用 **Gemini 4（Neon / Carbon / Hydrogen）**，性价比尝鲜与试错首选；**开通不成功退款**；注意：活动低价体验款，**仅负责开通，后续风险未知，掉了无售后** | [立即下单 Gemini 代开 3 个月（¥20.90）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) |
 
 ### 如果你需要更稳、带质保或需要反重力扫码协助：
 
 | 进阶方案 | 参考价 | 核心特点 | 购买入口 |
 | --- | --- | --- | --- |
-| 🔥 Gemini 正规充值 Pro 1个月成品账号 | **¥73.00** | 正规充值，**本店唯一 100% 可用 Gemini 4** | [查看详情](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
-| 🔥 Gemini Ultra 5x / 20x 成品账号 | **¥242.00** | 实付非 Bug 号，超高额度 | [查看详情](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
-| 谷歌疑难杂症解决（首登扫码/反重力扫码） | **¥69.00** | 专治谷歌首登扫码与反重力（Antigravity）扫码难题 | [查看详情](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
+| 🔥 Gemini 正规充值 Pro 1个月成品账号 | **¥73.00** | 正规充值，**本店唯一 100% 可用 Gemini 4** | [查看并购买 Gemini 正规充值 Pro 1个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
+| 🔥 Gemini Ultra 5x / 20x 成品账号 | **¥242.00** | 实付非 Bug 号，超高额度 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
+| 谷歌疑难杂症解决（首登扫码/反重力扫码） | **¥69.00** | 专治谷歌首登扫码与反重力（Antigravity）扫码难题 | [查看并购买 谷歌疑难杂症解决（首登扫码/反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
 
 ## 二、为什么推荐这个 ¥20.90 的 3 个月体验档？
 
@@ -40,7 +40,7 @@
 - **安全提醒**：建议注册账号后下单；游客下单时联系方式请勿少于 11 位（建议填手机号），防止卡密被恶意扫号。
 - **网络环境建议**：使用海外 AI 服务建议保持干净稳定的美国/日本等支持地区 IP，开启全局代理，避免一号多环境频繁切换。
 
-👉 **立即前往下单**：[Gemini 代开 3 个月（¥20.90 一杯奶茶钱直达）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) · [mChen AI军火库首页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
+👉 **立即前往下单**：[Gemini 代开 3 个月（¥20.90 一杯奶茶钱直达）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) · [mChen AI 军火库官网商城实时库存首页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
 ### 适用场景与常见需求说明
 

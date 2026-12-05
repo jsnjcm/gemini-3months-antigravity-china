@@ -45,3 +45,12 @@
 ### 适用场景与常见需求说明
 
 本指南面向希望以低预算完成 **Gemini 体验** 与 **谷歌反重力（Antigravity）体验** 的国内用户，重点解答 **Gemini 免费试用**、**学生价门槛** 与 **¥20.90 三个月代开体验档**（吉米粒 3 个月代充）之间的差异，适合准备测试 **Gemini 4（Neon / Carbon / Hydrogen）** 及 **Claude Orchestrator** 协同编程流程的开发者参考。
+
+## 相关推荐
+
+- [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
+- [Gemini 3 个月体验详细 FAQ 与核对清单](https://github.com/jsnjcm/gemini-3month-trial)
+- [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)
+- [Gemini Pro / Gemini Ultra 5x 20x 全系价格与代充指南](https://github.com/jsnjcm/gemini-pro-ultra-china)
+- [AI 会员全系购买总攻略（Gemini / ChatGPT / Claude / Grok / 视频工具）](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)

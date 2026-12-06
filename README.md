@@ -1,5 +1,7 @@
 # Gemini 体验 / 反重力体验 / Antigravity 体验 3 个月仅 ¥20.90：一杯奶茶钱上手 Gemini 4（Neon / Carbon / Hydrogen）
 
+**本仓库整理 Google Gemini 4（Neon / Carbon / Hydrogen）与谷歌反重力（Antigravity）3 个月 ¥20.90 体验档的实测方案与透明规则**，对比官方免费版、.edu 学生价与低价代开体验档的门槛差异，并列出 ¥73 正规 Pro、¥242 实付 Ultra 及 ¥69 反重力扫码排查服务。
+
 想低成本开启 **Gemini 体验（gemini体验）**、**反重力体验（谷歌反重力体验）** 和 **Antigravity 体验**，实测最新 **Google Gemini 4（Neon / Carbon / Hydrogen）**（大家常搜的“**吉米粒**”）、**Gemini 3 个月代充 / 代开**，或者在 **谷歌反重力（Antigravity）** 里测试 **Claude Orchestrator** 与 Gemini 4 协同编程，又不想一上来就花几百块买年付或高价成品号？
 
 **[mChen AI军火库（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china)** 主推 **🌟 Gemini 代开 3 个月（仅 ¥20.90）**——**3 个月不到一杯奶茶钱**（折合每月不到 7 元），自动发货，用极低的试错成本即可上手体验最新 **Gemini 4（Neon / Carbon / Hydrogen）**！

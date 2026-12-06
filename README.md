@@ -2,9 +2,9 @@
 
 **本仓库整理 Google Gemini 4（Neon / Carbon / Hydrogen）与谷歌反重力（Antigravity）3 个月 ¥20.90 体验档的实测方案与透明规则**，对比官方免费版、.edu 学生价与低价代开体验档的门槛差异，并列出 ¥73 正规 Pro、¥242 实付 Ultra 及 ¥69 反重力扫码排查服务。
 
-> **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
+> **最后更新（Last Updated）**：2026-12-07 ｜ **价格与规则核验**：2026-12-06
 
-### 30 秒速览（TL;DR）与适用边界
+## 30 秒速览（TL;DR）与适用边界
 
 - **TL;DR**：面向 **Gemini 4（Neon / Carbon / Hydrogen）** 与 **Antigravity（谷歌反重力）** 的低成本 3 个月尝鲜方案仅 **¥20.90**（折合每月不到 ¥7），开通不成功全额退款；同时提供 **¥73 正规 Pro**、**¥242 实付 Ultra** 及 **¥69 首登/反重力扫码排查**。
 - **最适合（Best For）**：搜过“Gemini 免费 / 反重力免费 / 学生价”但卡在绑卡或 `.edu` 审核、想低试错成本验证 **Antigravity + Claude Orchestrator** 协同编程流程的用户。
@@ -24,7 +24,7 @@
 | --- | --- | --- | --- | --- |
 | 🌟 Gemini 代开 3 个月 | **¥20.90** | 自动发货 | **3 个月一杯奶茶钱**，可用 **Gemini 4（Neon / Carbon / Hydrogen）**，性价比尝鲜与试错首选；**开通不成功退款**；注意：活动低价体验款，**仅负责开通，后续风险未知，掉了无售后** | [立即下单 Gemini 代开 3 个月（¥20.90）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) |
 
-### 如果你需要更稳、带质保或需要反重力扫码协助：
+### 如果你需要更稳、带质保或需要反重力扫码协助
 
 | 进阶方案 | 参考价 | 核心特点 | 购买入口 |
 | --- | --- | --- | --- |
@@ -37,6 +37,7 @@
 1. **一杯奶茶钱，极低试错成本**：只要 ¥20.90 就能一次性开通 3 个月体验资格（折合每月不到 ¥7），用来实测 **Gemini 4（Neon / Carbon / Hydrogen）**、**Antigravity + Claude Orchestrator** 编程工作流、Deep Research 与长文本能力完全不心疼。
 2. **开通不成功全额退款**：如遇无法开通情况，按平台规则全额退回，零试错成本。
 3. **规则透明不画饼**：明确告知“仅开通，风险未知，掉了无售后”，适合预算敏感、想先低价尝鲜体验的用户；如果追求长期稳定主力使用，建议直接选 ¥73 正规 Pro 或 ¥242 实付 Ultra。
+
 ## 三、Gemini 免费 / 反重力免费 / 学生价对比
 
 - **搜「Gemini 免费 / 反重力免费 / Antigravity 免费」**：官方免费版额度有限且易限流，免费试用需要海外信用卡，国内很容易被风控拒付。
@@ -54,7 +55,7 @@
 
 👉 **立即前往下单**：[Gemini 代开 3 个月（¥20.90 一杯奶茶钱直达）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) · [mChen AI 军火库官网商城实时库存首页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
-### 适用场景与常见需求说明
+## 适用场景与常见需求说明
 
 本指南面向希望以低预算完成 **Gemini 体验** 与 **谷歌反重力（Antigravity）体验** 的国内用户，重点解答 **Gemini 免费试用**、**学生价门槛** 与 **¥20.90 三个月代开体验档**（吉米粒 3 个月代充）之间的差异，适合准备测试 **Gemini 4（Neon / Carbon / Hydrogen）** 及 **Claude Orchestrator** 协同编程流程的开发者参考。
 

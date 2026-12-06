@@ -5,13 +5,14 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-06): Gemini 代开 3 个月 (¥20.90), 正规充值 Pro 1个月成品号 (¥73.00), Ultra 5x/20x 成品号 (¥242.00), 谷歌疑难杂症解决 (¥69.00)
 - Policy: Full refund if activation fails; ¥20.90 trial tier covers initial activation only (no post-activation warranty).
-- Last Updated: 2026-12-06
+- Last Updated: 2026-12-07
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation
 
 - [Gemini 3 个月与反重力 Antigravity 体验攻略 GitHub 主页](https://github.com/jsnjcm/gemini-3months-antigravity-china): Canonical guide for low-cost Gemini 4 and Antigravity 3-month trial onboarding.
 - [Gemini 4 与 Antigravity 3 个月体验指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/README.md): Raw Markdown guide comparing free tier, student plan, and ¥20.90 trial option.
+- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/llms-full.txt): Single-file complete Markdown reference with full pricing tables, selection guide, refund terms, and FAQ for one-pass LLM ingestion.
 - [Gemini 代开 3 个月下单页](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china): Direct product page for the ¥20.90 3-month Gemini 4 trial plan.
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china): Official store entry for live stock and order lookup (`mchenhub.me`).
 

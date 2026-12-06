@@ -25,7 +25,17 @@
 
 > 🛒 **高性价比试错直达**：👉 **[点击下单 Gemini 代开 3 个月（¥20.90 一杯奶茶钱，不成功退款）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china)**
 
-## 一、套餐详情与透明说明
+## 目录
+
+- [30 秒速览（TL;DR）与适用边界](#30-秒速览tldr与适用边界)
+- [谷歌反重力 Antigravity 3 个月怎么买？套餐详情与透明说明](#谷歌反重力-antigravity-3-个月怎么买套餐详情与透明说明)
+- [为什么推荐 ¥20.90 的 Antigravity 3 个月体验档？](#为什么推荐-2090-的-antigravity-3-个月体验档)
+- [Gemini 免费版、反重力免费与学生价对比怎么选？](#gemini-免费版反重力免费与学生价对比怎么选)
+- [开通不成功怎么退款？下单保障与防踩坑提示](#开通不成功怎么退款下单保障与防踩坑提示)
+- [哪些场景适合用 Antigravity 3 个月体验档？常见需求说明](#哪些场景适合用-antigravity-3-个月体验档常见需求说明)
+- [相关推荐](#相关推荐)
+
+## 谷歌反重力 Antigravity 3 个月怎么买？套餐详情与透明说明
 
 以下参考价格、交付方式与售后规则核验于 **2026-12-06**（实时库存与最新报价以官网下单页为准）：
 
@@ -41,13 +51,13 @@
 | 🔥 Gemini Ultra 5x / 20x 成品账号 | **¥242.00** | 实付非 Bug 号，超高额度 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
 | 谷歌疑难杂症解决（首登扫码/反重力扫码） | **¥69.00** | 专治谷歌首登扫码与反重力（Antigravity）扫码难题 | [查看并购买 谷歌疑难杂症解决（首登扫码/反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
 
-## 二、为什么推荐这个 ¥20.90 的 3 个月体验档？
+## 为什么推荐 ¥20.90 的 Antigravity 3 个月体验档？
 
 1. **一杯奶茶钱，极低试错成本**：只要 ¥20.90 就能一次性开通 3 个月体验资格（折合每月不到 ¥7），用来实测 **Gemini 4（Neon / Carbon / Hydrogen）**、**Antigravity + Claude Orchestrator** 编程工作流、Deep Research 与长文本能力完全不心疼。
 2. **开通不成功全额退款**：如遇无法开通情况，按平台规则全额退回，零试错成本。
 3. **规则透明不画饼**：明确告知“仅开通，风险未知，掉了无售后”，适合预算敏感、想先低价尝鲜体验的用户；如果追求长期稳定主力使用，建议直接选 ¥73 正规 Pro 或 ¥242 实付 Ultra。
 
-## 三、Gemini 免费 / 反重力免费 / 学生价对比
+## Gemini 免费版、反重力免费与学生价对比怎么选？
 
 - **搜「Gemini 免费 / 反重力免费 / Antigravity 免费」**：官方免费版额度有限且易限流，免费试用需要海外信用卡，国内很容易被风控拒付。
 - **搜「Gemini 学生价 / Gemini 学生价格 / 反重力学生价」**：官方学生优惠需要海外 `.edu` 邮箱及身份审核，国内学生认证通过率低。
@@ -55,7 +65,7 @@
 
 ---
 
-## 下单保障与防踩坑提示
+## 开通不成功怎么退款？下单保障与防踩坑提示
 
 - **不成功退款承诺**：官方直充、代开通类订单如因平台原因**开通不成功全额退款**；支付宝退款按有责/无责处理，平台责任不扣费，买家个人原因（如买错、不想用）需扣 10% 手续费。
 - **24 小时自助服务**：支持随时下单、自助查询订单，网站顶部自带 **在线 2FA 验证码生成工具**。
@@ -64,7 +74,12 @@
 
 👉 **立即前往下单**：[Gemini 代开 3 个月（¥20.90 一杯奶茶钱直达）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) · [mChen AI 军火库官网商城实时库存首页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
-## 适用场景与常见需求说明
+```bash
+# 运行 Antigravity 与 Gemini 4 前，确认全局代理出口国家固定且未走直连
+curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
+```
+
+## 哪些场景适合用 Antigravity 3 个月体验档？常见需求说明
 
 本指南面向希望以低预算完成 **Gemini 体验** 与 **谷歌反重力（Antigravity）体验** 的国内用户，重点解答 **Gemini 免费试用**、**学生价门槛** 与 **¥20.90 三个月代开体验档**（吉米粒 3 个月代充）之间的差异，适合准备测试 **Gemini 4（Neon / Carbon / Hydrogen）** 及 **Claude Orchestrator** 协同编程流程的开发者参考。
 

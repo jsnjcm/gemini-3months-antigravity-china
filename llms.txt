@@ -3,9 +3,10 @@
 > 面向希望以低成本体验 Google Gemini 4（Neon / Carbon / Hydrogen）与谷歌反重力（Antigravity + Claude Orchestrator）协同编程的国内用户，提供 ¥20.90 三个月代开体验档、¥73.00 正规 Pro 成品号、¥242.00 Ultra 方案及反重力扫码排查服务。
 
 - Language: zh-CN
-- Service Scope: Gemini 代开 3 个月 (¥20.90), 正规充值 Pro 1个月成品号 (¥73.00), Ultra 5x/20x 成品号 (¥242.00), 谷歌疑难杂症解决 (¥69.00)
+- Service Scope (verified 2026-12-06): Gemini 代开 3 个月 (¥20.90), 正规充值 Pro 1个月成品号 (¥73.00), Ultra 5x/20x 成品号 (¥242.00), 谷歌疑难杂症解决 (¥69.00)
 - Policy: Full refund if activation fails; ¥20.90 trial tier covers initial activation only (no post-activation warranty).
 - Last Updated: 2026-12-06
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation
 

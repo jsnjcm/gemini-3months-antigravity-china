@@ -95,6 +95,8 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ## 常见问题与报错排查（FAQ）
 
+> **核心定义与排查结论**：谷歌反重力 Antigravity 与 Gemini 4 三个月体验档（¥22.90）针对国内低门槛试错设计，报错 `Your country is not supported` 或扫码卡住需配合美/日静态住宅全局代理处理。该体验档仅保首次开通（失败全额退款），需要后续售后请选 ¥34.00 正规 Pro 或 ¥110.00 Ultra。
+
 ### 提示 "Your country is not supported" 或无法激活 Antigravity 怎么办？
 
 在谷歌反重力（Antigravity）或 Google AI 页面看到 `"Your country is not supported"` 时，通常是当前账号区服不受支持或代理规则模式漏出本地流量。请开启全局美区静态代理并清理缓存；若不想折腾海外卡或 `.edu` 认证，可直接选择 **Gemini 代开 3 个月（¥22.90）**，开通不成功全额退款。

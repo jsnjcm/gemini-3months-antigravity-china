@@ -52,6 +52,13 @@
 | 🔥 Gemini Ultra 5x / 20x 成品账号 | **¥110.00** | 实付非 Bug 号，超高额度 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
 | 谷歌疑难杂症解决（首登扫码/反重力扫码） | **¥69.00** | 专治谷歌首登扫码与反重力（Antigravity）扫码难题 | [查看并购买 谷歌疑难杂症解决（首登扫码/反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
 
+### 官方定价基准与参考来源
+
+对照 [Google AI 官方订阅页（gemini.google/subscriptions）](https://gemini.google/subscriptions) 公开定价标准（按 1 USD ≈ 7.25 RMB 折算）：
+
+- **Google AI Pro（官方 $19.99/月，3 个月约 $59.97 ≈ ¥435）**：**¥22.90 三个月代开体验档**（均价不到 **¥8/月**）将 3 个月试错门槛降低约 **95%**，无需海外卡或 `.edu` 认证即可测试 **Gemini 4（Neon / Carbon / Hydrogen）** 与 **Antigravity**。
+- **主力与高配额参考**：**¥34.00 正规充值 Pro** 约为官网月价的 **23%**；**¥110.00 实付 Ultra 成品号** 对比官方 **Google AI Ultra（$249.99/月，约 ¥1,810/月）** 节省超 **93%**。
+
 ## 为什么推荐 ¥22.90 的 Antigravity 3 个月体验档？
 
 **¥22.90 Gemini 代开 3 个月** 均价不到 **¥8/月**，免去海外银行卡与 `.edu` 学生身份门槛即可实测 **Gemini 4（Neon / Carbon / Hydrogen）** 与 **Antigravity + Claude Orchestrator** 工作流，开通不成功 **100% 全额退款**。

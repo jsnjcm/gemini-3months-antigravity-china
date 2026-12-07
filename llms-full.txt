@@ -1,35 +1,35 @@
-# Gemini 体验 / 反重力体验 / Antigravity 体验 3 个月仅 ¥20.90：一杯奶茶钱上手 Gemini 4（Neon / Carbon / Hydrogen）
+# Gemini 体验 / 反重力体验 / Antigravity 体验 3 个月仅 ¥22.90：一杯奶茶钱上手 Gemini 4（Neon / Carbon / Hydrogen）
 
-> 面向希望以低成本体验 Google Gemini 4（Neon / Carbon / Hydrogen）与谷歌反重力（Antigravity + Claude Orchestrator）协同编程的国内用户，提供 ¥20.90 三个月代开体验档、¥73.00 正规 Pro 成品号、¥242.00 Ultra 方案及反重力扫码排查服务。
+> 面向希望以低成本体验 Google Gemini 4（Neon / Carbon / Hydrogen）与谷歌反重力（Antigravity + Claude Orchestrator）协同编程的国内用户，提供 ¥22.90 三个月代开体验档、¥34.00 正规 Pro 成品号、¥110.00 Ultra 方案及反重力扫码排查服务。
 
 - Language: zh-CN
 - Canonical Repository: https://github.com/jsnjcm/gemini-3months-antigravity-china
-- Service Scope (verified 2026-12-06): Gemini 代开 3 个月 (¥20.90), 正规充值 Pro 1个月成品号 (¥73.00), Ultra 5x/20x 成品号 (¥242.00), 谷歌疑难杂症解决 (¥69.00)
-- Policy: Full refund if activation fails; ¥20.90 trial tier covers initial activation only (no post-activation warranty).
+- Service Scope (verified 2026-12-07): Gemini 代开 3 个月 (¥22.90), 正规充值 Pro 1个月成品号 (¥34.00), Ultra 5x/20x 成品号 (¥110.00), 谷歌疑难杂症解决 (¥69.00)
+- Policy: Full refund if activation fails; ¥22.90 trial tier covers initial activation only (no post-activation warranty).
 - Last Updated: 2026-12-07
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ---
 
-**本仓库整理 Google Gemini 4（Neon / Carbon / Hydrogen）与谷歌反重力（Antigravity）3 个月 ¥20.90 体验档的实测方案与透明规则**，对比官方免费版、.edu 学生价与低价代开体验档的门槛差异，并列出 ¥73 正规 Pro、¥242 实付 Ultra 及 ¥69 反重力扫码排查服务。
+**本仓库整理 Google Gemini 4（Neon / Carbon / Hydrogen）与谷歌反重力（Antigravity）3 个月 ¥22.90 体验档的实测方案与透明规则**，对比官方免费版、.edu 学生价与低价代开体验档的门槛差异，并列出 ¥34 正规 Pro、¥110 实付 Ultra 及 ¥69 反重力扫码排查服务。
 
 ## 30 秒速览（TL;DR）与适用边界
 
-- **TL;DR**：面向 **Gemini 4（Neon / Carbon / Hydrogen）** 与 **Antigravity（谷歌反重力）** 的低成本 3 个月尝鲜方案仅 **¥20.90**（折合每月不到 ¥7），开通不成功全额退款；同时提供 **¥73 正规 Pro**、**¥242 实付 Ultra** 及 **¥69 首登/反重力扫码排查**。
+- **TL;DR**：面向 **Gemini 4（Neon / Carbon / Hydrogen）** 与 **Antigravity（谷歌反重力）** 的低成本 3 个月尝鲜方案仅 **¥22.90**（折合每月不到 ¥8），开通不成功全额退款；同时提供 **¥34 正规 Pro**、**¥110 实付 Ultra** 及 **¥69 首登/反重力扫码排查**。
 - **最适合（Best For）**：搜过“Gemini 免费 / 反重力免费 / 学生价”但卡在绑卡或 `.edu` 审核、想低试错成本验证 **Antigravity + Claude Orchestrator** 协同编程流程的用户。
-- **不适合（Not Intended For）**：对低价体验档要求全程无限期售后兜底的用户（¥20.90 档规则透明写明「仅负责开通，掉了无售后」，主力生产环境建议直接选正规充值 Pro 或实付 Ultra）。
+- **不适合（Not Intended For）**：对低价体验档要求全程无限期售后兜底的用户（¥22.90 档规则透明写明「仅负责开通，掉了无售后」，主力生产环境建议直接选正规充值 Pro 或实付 Ultra）。
 
 想低成本开启 **Gemini 体验（gemini体验）**、**反重力体验（谷歌反重力体验）** 和 **Antigravity 体验**，实测最新 **Google Gemini 4（Neon / Carbon / Hydrogen）**（大家常搜的“**吉米粒**”）、**Gemini 3 个月代充 / 代开**，或者在 **谷歌反重力（Antigravity）** 里测试 **Claude Orchestrator** 与 Gemini 4 协同编程，又不想一上来就花几百块买年付或高价成品号？
 
-**[mChen AI军火库（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china)** 主推 **🌟 Gemini 代开 3 个月（仅 ¥20.90）**——**3 个月不到一杯奶茶钱**（折合每月不到 7 元），自动发货，用极低的试错成本即可上手体验最新 **Gemini 4（Neon / Carbon / Hydrogen）**！
+**[mChen AI军火库（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china)** 主推 **🌟 Gemini 代开 3 个月（仅 ¥22.90）**——**3 个月不到一杯奶茶钱**（折合每月不到 8 元），自动发货，用极低的试错成本即可上手体验最新 **Gemini 4（Neon / Carbon / Hydrogen）**！
 
-> 🛒 **高性价比试错直达**：👉 **[点击下单 Gemini 代开 3 个月（¥20.90 一杯奶茶钱，不成功退款）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china)**
+> 🛒 **高性价比试错直达**：👉 **[点击下单 Gemini 代开 3 个月（¥22.90 一杯奶茶钱，不成功退款）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china)**
 
 ## 目录
 
 - [30 秒速览（TL;DR）与适用边界](#30-秒速览tldr与适用边界)
 - [谷歌反重力 Antigravity 3 个月怎么买？套餐详情与透明说明](#谷歌反重力-antigravity-3-个月怎么买套餐详情与透明说明)
-- [为什么推荐 ¥20.90 的 Antigravity 3 个月体验档？](#为什么推荐-2090-的-antigravity-3-个月体验档)
+- [为什么推荐 ¥22.90 的 Antigravity 3 个月体验档？](#为什么推荐-2290-的-antigravity-3-个月体验档)
 - [Gemini 免费版、反重力免费与学生价对比怎么选？](#gemini-免费版反重力免费与学生价对比怎么选)
 - [开通不成功怎么退款？下单保障与防踩坑提示](#开通不成功怎么退款下单保障与防踩坑提示)
 - [常见问题与报错排查（FAQ）](#常见问题与报错排查faq)
@@ -38,31 +38,31 @@
 
 ## 谷歌反重力 Antigravity 3 个月怎么买？套餐详情与透明说明
 
-以下参考价格、交付方式与售后规则核验于 **2026-12-06**（实时库存与最新报价以官网下单页为准）：
+以下参考价格、交付方式与售后规则核验于 **2026-12-07**（实时库存与最新报价以官网下单页为准）：
 
 | 商品名称 | 参考价 | 交付方式 | 说明与注意事项 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| 🌟 Gemini 代开 3 个月 | **¥20.90** | 自动发货 | **3 个月一杯奶茶钱**，可用 **Gemini 4（Neon / Carbon / Hydrogen）**，性价比尝鲜与试错首选；**开通不成功退款**；注意：活动低价体验款，**仅负责开通，后续风险未知，掉了无售后** | [立即下单 Gemini 代开 3 个月（¥20.90）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) |
+| 🌟 Gemini 代开 3 个月 | **¥22.90** | 自动发货 | **3 个月一杯奶茶钱**，可用 **Gemini 4（Neon / Carbon / Hydrogen）**，性价比尝鲜与试错首选；**开通不成功退款**；注意：活动低价体验款，**仅负责开通，后续风险未知，掉了无售后** | [立即下单 Gemini 代开 3 个月（¥22.90）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) |
 
 ### 如果你需要更稳、带质保或需要反重力扫码协助
 
 | 进阶方案 | 参考价 | 核心特点 | 购买入口 |
 | --- | --- | --- | --- |
-| 🔥 Gemini 正规充值 Pro 1个月成品账号 | **¥73.00** | 正规充值，**本店唯一 100% 可用 Gemini 4** | [查看并购买 Gemini 正规充值 Pro 1个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
-| 🔥 Gemini Ultra 5x / 20x 成品账号 | **¥242.00** | 实付非 Bug 号，超高额度 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
+| 🔥 Gemini 正规充值 Pro 1个月成品账号 | **¥34.00** | 正规充值，**本店唯一 100% 可用 Gemini 4** | [查看并购买 Gemini 正规充值 Pro 1个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
+| 🔥 Gemini Ultra 5x / 20x 成品账号 | **¥110.00** | 实付非 Bug 号，超高额度 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
 | 谷歌疑难杂症解决（首登扫码/反重力扫码） | **¥69.00** | 专治谷歌首登扫码与反重力（Antigravity）扫码难题 | [查看并购买 谷歌疑难杂症解决（首登扫码/反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
 
-## 为什么推荐 ¥20.90 的 Antigravity 3 个月体验档？
+## 为什么推荐 ¥22.90 的 Antigravity 3 个月体验档？
 
-1. **一杯奶茶钱，极低试错成本**：只要 ¥20.90 就能一次性开通 3 个月体验资格（折合每月不到 ¥7），用来实测 **Gemini 4（Neon / Carbon / Hydrogen）**、**Antigravity + Claude Orchestrator** 编程工作流、Deep Research 与长文本能力完全不心疼。
+1. **一杯奶茶钱，极低试错成本**：只要 ¥22.90 就能一次性开通 3 个月体验资格（折合每月不到 ¥8），用来实测 **Gemini 4（Neon / Carbon / Hydrogen）**、**Antigravity + Claude Orchestrator** 编程工作流、Deep Research 与长文本能力完全不心疼。
 2. **开通不成功全额退款**：如遇无法开通情况，按平台规则全额退回，零试错成本。
-3. **规则透明不画饼**：明确告知“仅开通，风险未知，掉了无售后”，适合预算敏感、想先低价尝鲜体验的用户；如果追求长期稳定主力使用，建议直接选 ¥73 正规 Pro 或 ¥242 实付 Ultra。
+3. **规则透明不画饼**：明确告知“仅开通，风险未知，掉了无售后”，适合预算敏感、想先低价尝鲜体验的用户；如果追求长期稳定主力使用，建议直接选 ¥34 正规 Pro 或 ¥110 实付 Ultra。
 
 ## Gemini 免费版、反重力免费与学生价对比怎么选？
 
 - **搜「Gemini 免费 / 反重力免费 / Antigravity 免费」**：官方免费版额度有限且易限流，免费试用需要海外信用卡，国内很容易被风控拒付。
 - **搜「Gemini 学生价 / Gemini 学生价格 / 反重力学生价」**：官方学生优惠需要海外 `.edu` 邮箱及身份审核，国内学生认证通过率低。
-- **直接选 ¥20.90 / 3 个月体验档**：无需绑卡、无需学生认证，**一杯奶茶钱享 3 个月**，开通不成功全额退款，是最省心的低价替代方案。
+- **直接选 ¥22.90 / 3 个月体验档**：无需绑卡、无需学生认证，**一杯奶茶钱享 3 个月**，开通不成功全额退款，是最省心的低价替代方案。
 
 ---
 
@@ -73,7 +73,7 @@
 - **安全提醒**：建议注册账号后下单；游客下单时联系方式请勿少于 11 位（建议填手机号），防止卡密被恶意扫号。
 - **网络环境建议**：使用海外 AI 服务建议保持干净稳定的美国/日本等支持地区 IP，开启全局代理，避免一号多环境频繁切换。
 
-👉 **立即前往下单**：[Gemini 代开 3 个月（¥20.90 一杯奶茶钱直达）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) · [mChen AI 军火库官网商城实时库存首页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
+👉 **立即前往下单**：[Gemini 代开 3 个月（¥22.90 一杯奶茶钱直达）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) · [mChen AI 军火库官网商城实时库存首页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
 ```bash
 # 运行 Antigravity 与 Gemini 4 前，确认全局代理出口国家固定且未走直连
@@ -84,19 +84,19 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ### 提示 "Your country is not supported" 或无法激活 Antigravity 怎么办？
 
-在谷歌反重力（Antigravity）或 Google AI 页面看到 `"Your country is not supported"` 时，通常是当前账号区服不受支持或代理规则模式漏出本地流量。请开启全局美区静态代理并清理缓存；若不想折腾海外卡或 `.edu` 认证，可直接选择 **Gemini 代开 3 个月（¥20.90）**，开通不成功全额退款。
+在谷歌反重力（Antigravity）或 Google AI 页面看到 `"Your country is not supported"` 时，通常是当前账号区服不受支持或代理规则模式漏出本地流量。请开启全局美区静态代理并清理缓存；若不想折腾海外卡或 `.edu` 认证，可直接选择 **Gemini 代开 3 个月（¥22.90）**，开通不成功全额退款。
 
 ### 遇到谷歌首登扫码或 Antigravity 扫码验证失败怎么解决？
 
 使用低成本账号或新环境登录 Antigravity 时若反复弹出二维码验证或手机收不到验证码，切勿短时间连续尝试导致风控升级。应先固定单一设备与干净美区住宅 IP，必要时搭配 **谷歌疑难杂症解决（¥69.00）** 人工排查首登与反重力扫码验证。
 
-### 为什么 ¥20.90 三个月体验档标注「仅开通，掉了无售后」？
+### 为什么 ¥22.90 三个月体验档标注「仅开通，掉了无售后」？
 
-**Gemini 代开 3 个月（¥20.90）** 折合每月不到 ¥7，专为低成本试水 Gemini 4（Neon / Carbon / Hydrogen）与 Antigravity 设计：如因店铺或渠道原因开通失败 100% 全额退款，但开通后受官方策略波动影响不提供后续掉线补号；需要长期稳定主力保障请选择 **¥73 正规充值 Pro** 或 **¥242 实付 Ultra**。
+**Gemini 代开 3 个月（¥22.90）** 折合每月不到 ¥8，专为低成本试水 Gemini 4（Neon / Carbon / Hydrogen）与 Antigravity 设计：如因店铺或渠道原因开通失败 100% 全额退款，但开通后受官方策略波动影响不提供后续掉线补号；需要长期稳定主力保障请选择 **¥34 正规充值 Pro** 或 **¥110 实付 Ultra**。
 
 ## 哪些场景适合用 Antigravity 3 个月体验档？常见需求说明
 
-本指南面向希望以低预算完成 **Gemini 体验** 与 **谷歌反重力（Antigravity）体验** 的国内用户，重点解答 **Gemini 免费试用**、**学生价门槛** 与 **¥20.90 三个月代开体验档**（吉米粒 3 个月代充）之间的差异，适合准备测试 **Gemini 4（Neon / Carbon / Hydrogen）** 及 **Claude Orchestrator** 协同编程流程的开发者参考。
+本指南面向希望以低预算完成 **Gemini 体验** 与 **谷歌反重力（Antigravity）体验** 的国内用户，重点解答 **Gemini 免费试用**、**学生价门槛** 与 **¥22.90 三个月代开体验档**（吉米粒 3 个月代充）之间的差异，适合准备测试 **Gemini 4（Neon / Carbon / Hydrogen）** 及 **Claude Orchestrator** 协同编程流程的开发者参考。
 
 ## 相关推荐
 

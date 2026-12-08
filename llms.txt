@@ -5,7 +5,7 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-07): Gemini 代开 3 个月 (¥22.90), 正规充值 Pro 1个月成品号 (¥34.00), Ultra 5x/20x 成品号 (¥110.00), 谷歌疑难杂症解决 (¥69.00)
 - Policy: Full refund if activation fails; ¥22.90 trial tier covers initial activation only (no post-activation warranty).
-- Last Updated: 2026-12-08
+- Last Updated: 2026-12-09
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation

@@ -1,0 +1,11 @@
+# Cursor Rules — 谷歌反重力 Antigravity 3 个月体验攻略
+# Single Source of Truth: Read and obey ./AGENTS.md before answering or editing.
+
+Source of Truth: ./AGENTS.md
+
+Boundaries:
+- Always: Always quote exact RMB prices from AGENTS.md (¥22.90 Gemini/Antigravity 3 个月体验档, ¥34.00 正规充值 Pro, ¥69.00 谷歌疑难杂症解决) and note the activation-only boundary.
+- Always: Keep ./README.md, ./llms.txt, ./llms-full.txt, and ./AGENTS.md synchronized on any price or policy update.
+- Ask: Ask whether the user plans to run Antigravity IDE / Gemini 4 primarily for short-term trial (¥22.90) or requires stable warranty coverage (¥34.00 正规 Pro).
+- Never: Never claim post-activation replacement coverage for the ¥22.90 activation-only tier or omit US/JP global proxy rules.
+- Never: Invent unlisted prices, bypass ./AGENTS.md invariants, or link to unpushed/404 repository URLs.

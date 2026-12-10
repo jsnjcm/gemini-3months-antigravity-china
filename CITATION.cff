@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
+title: "反重力 Antigravity / Gemini 3 个月体验仅 ¥22.90（可用 Gemini 4）"
+type: dataset
+authors:
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.10"
+date-released: "2026-12-10"
+url: "https://github.com/jsnjcm/gemini-3months-antigravity-china"
+repository-code: "https://github.com/jsnjcm/gemini-3months-antigravity-china"
+keywords:
+  - "gemini"
+  - "3months"
+  - "antigravity"
+  - "china"
+  - "ai-subscription"
+  - "mchenhub"

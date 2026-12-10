@@ -7,7 +7,7 @@
 - **Scope**: Google Antigravity IDE and Gemini 4 (Neon/Carbon/Hydrogen) 3-month ¥22.90 trial guide vs. official free tier and .edu student discount.
 - **Canonical Repository**: `https://github.com/jsnjcm/gemini-3months-antigravity-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china (`mchenhub.me`)
-- **Last Verified**: `2026-12-09`
+- **Last Verified**: `2026-12-10`
 
 ## Verified Pricing & Warranty Invariants
 

@@ -51,6 +51,7 @@
 - [为什么推荐 ¥22.90 的 Antigravity 3 个月体验档？](#为什么推荐-2290-的-antigravity-3-个月体验档)
 - [Gemini 免费版、反重力免费与学生价对比怎么选？](#gemini-免费版反重力免费与学生价对比怎么选)
 - [开通不成功怎么退款？下单保障与防踩坑提示](#开通不成功怎么退款下单保障与防踩坑提示)
+- [反重力 Antigravity 与 Gemini 4 兼容哪些平台与网络？环境矩阵](#反重力-antigravity-与-gemini-4-兼容哪些平台与网络环境矩阵)
 - [常见问题与报错排查（FAQ）](#常见问题与报错排查faq)
 - [哪些场景适合用 Antigravity 3 个月体验档？常见需求说明](#哪些场景适合用-antigravity-3-个月体验档常见需求说明)
 - [相关推荐](#相关推荐)
@@ -99,6 +100,18 @@ flowchart LR
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
 
+<a id="compatibility"></a>
+## 反重力 Antigravity 与 Gemini 4 兼容哪些平台与网络？环境矩阵
+
+面向 **Google Antigravity（谷歌反重力）** 与 **Gemini 4** 的不同价位方案在客户端稳定性与网络环境上的要求如下：
+
+| 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
+| --- | --- | --- | --- |
+| Gemini 代开 3 个月体验档（¥22.90） | Google Antigravity IDE（含 Claude Orchestrator）、Gemini 4（Neon/Carbon/Hydrogen）、Gemini Web | 固定受支持地区（US/JP）静态全局代理 + 独立 Chrome Profile | 低试错成本体验版；仅负责开通、掉了无售后，开通失败全额退款 |
+| Gemini 正规充值 Pro 1 个月成品号（¥34.00） | Antigravity IDE、Gemini 4 全量能力、Google AI Pro 生态 | 稳定美/日住宅节点（禁用香港与高频跳区节点） | 本店唯一 100% 可用 Gemini 4 稳定档 |
+| Gemini Ultra 5x / 20x 成品账号（¥110.00） | 高频 Antigravity 多模型编排、科研长上下文检索 | 独享静态住宅 IP + 独立浏览器环境隔离 | 实付非 Bug 号，适合高强度生产与科研 |
+| 谷歌疑难杂症解决（¥69.00） | 首登扫码验证与 Antigravity 反重力扫码排障 | 按指导固定单地区网络并配合验证 | 人工一对一处理扫码卡点 |
+
 <a id="faq"></a>
 ## 常见问题与报错排查（FAQ）
 
@@ -133,6 +146,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
 - **2026-12-10（多源时间戳对齐与目录锚点校验）**：完成 `README.md`、`llms.txt`、`llms-full.txt` 与 `AGENTS.md` 核验时间戳同步至 `2026-12-10`，并通过离线 GitHub-slugger 校验全部 `## 目录` 锚点零断链。
 - **2026-12-10（正文语境内链升级）**：在核心选型对比与使用说明正文中自然嵌入同生态关联仓库上下文内链，提升正文语义关联度并避免仅依赖文末相关推荐列表。

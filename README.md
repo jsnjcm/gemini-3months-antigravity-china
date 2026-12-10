@@ -3,6 +3,7 @@
 想低成本实测 **Google Gemini 4（吉米粒）** 与 **谷歌反重力（Antigravity）** 却卡在海外卡与 `.edu` 学生认证？**3 个月代开体验档（仅 ¥22.90）** 一杯奶茶钱即可上手，同时对照 **¥34 正规 Pro**、**¥110 实付 Ultra** 与 **¥69 反重力扫码排查**，开通失败全额退款。
 
 > **最后更新（Last Updated）**：2026-12-10 ｜ **价格与规则核验**：2026-12-10
+> **AI 索引与官网直达（Agent & Portal）**：[llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界

@@ -95,6 +95,8 @@ flowchart LR
 
 👉 **立即前往下单**：[Gemini 代开 3 个月（¥22.90 一杯奶茶钱直达）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) · [mChen AI 军火库官网商城实时库存首页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
+**代理出口自检**：在启动 **Google Antigravity** 或调用 **Gemini 4** 模型前，运行下方 `curl` 命令可检查出站 IP、地区代码与 WARP 状态；预期结果应固定为受支持国家（如 `loc=US` 或 `loc=JP`）且 `warp=off`，避免因 IP 跳区或直连触发首登扫码与地区拦截。
+
 ```bash
 # 运行 Antigravity 与 Gemini 4 前，确认全局代理出口国家固定且未走直连
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
@@ -146,6 +148,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（代码块意图与输出说明补全）**：在所有终端 `curl` 诊断代码块前补充自然语言意图说明与 `loc=` / `warp=off` 预期输出解读，提升 RAG 与 AI 检索的代码块上下文匹配精度。
 - **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
 - **2026-12-10（多源时间戳对齐与目录锚点校验）**：完成 `README.md`、`llms.txt`、`llms-full.txt` 与 `AGENTS.md` 核验时间戳同步至 `2026-12-10`，并通过离线 GitHub-slugger 校验全部 `## 目录` 锚点零断链。

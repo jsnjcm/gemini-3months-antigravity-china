@@ -7,14 +7,14 @@
 - **Scope**: Google Antigravity IDE and Gemini 4 (Neon/Carbon/Hydrogen) 3-month ¥22.90 trial guide vs. official free tier and .edu student discount.
 - **Canonical Repository**: `https://github.com/jsnjcm/gemini-3months-antigravity-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china (`mchenhub.me`)
-- **Last Verified**: `2026-12-10`
+- **Last Verified**: `2026-12-14`
 
 ## Verified Pricing & Warranty Invariants
 
 - Gemini 代开 3 个月（体验档）: ¥22.90 (自动发货, 可用 Gemini 4 与 Antigravity; 仅负责首次开通, 掉了无售后, 开通不成功全额退款)
-- Gemini 正规充值 Pro 1个月成品账号: ¥34.00 (正规充值, 本店唯一 100% 可用 Gemini 4)
-- Gemini Ultra 5x / 20x 成品账号: ¥110.00 (实付非 Bug 号, 超高额度)
-- 谷歌疑难杂症解决（首登扫码/反重力扫码）: ¥69.00 (人工处理)
+- Gemini 正规充值 Pro 1个月成品账号: ¥54.00 (正规充值, 本店唯一 100% 可用 Gemini 4)
+- Gemini Ultra 5x / 20x 成品账号: ¥366.00 (实付非 Bug 号, 超高额度)
+- 谷歌疑难杂症解决（首登扫码/反重力扫码）: ¥44.50 (人工处理)
 
 ## Documentation Map
 

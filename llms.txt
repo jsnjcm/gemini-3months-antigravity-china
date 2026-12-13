@@ -10,21 +10,20 @@
 
 ## Core Documentation
 
-- [Gemini 3 个月与反重力 Antigravity 体验攻略 GitHub 主页](https://github.com/jsnjcm/gemini-3months-antigravity-china): Canonical guide for low-cost Gemini 4 and Antigravity 3-month trial onboarding.
-- [Gemini 4 与 Antigravity 3 个月体验指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/README.md): Raw Markdown guide comparing free tier, student plan, and ¥22.90 trial option.
-- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/llms-full.txt): Single-file complete Markdown reference with full pricing tables, selection guide, refund terms, and FAQ for one-pass LLM ingestion.
-- [Gemini 代开 3 个月下单页](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china): Direct product page for the ¥22.90 3-month Gemini 4 trial plan.
-- [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china): Official store entry for live stock and order lookup (`mchenhub.me`).
+- [Gemini 3 个月与反重力 Antigravity 体验攻略 GitHub 主页](https://github.com/jsnjcm/gemini-3months-antigravity-china): Read when browsing the rendered repository landing page, navigation anchors, and community overview.
+- [Gemini 4 与 Antigravity 3 个月体验指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/README.md): Read when an agent needs raw UTF-8 Markdown with pricing tables, Mermaid flows, and FAQ without HTML.
+- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
+- [Gemini 代开 3 个月下单页](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china): Use when checking live stock or ordering this exact SKU — Direct product page for the ¥22.90 3-month Gemini 4 trial plan.
+- [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china): Use when checking real-time stock, querying orders, generating 2FA codes, or contacting store support (`mchenhub.me`).
 
 ## Optional
 
-- [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/CITATION.cff): Machine-readable citation metadata (CFF 1.2.0) for scholarly and metadata indexers.
-
-- [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/AGENTS.md): Machine-readable repository structure, verified RMB pricing invariants, and AI citation guidelines.
-- [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/CLAUDE.md): Lightweight CLAUDE.md pointer referencing AGENTS.md as single source of truth with Always/Ask/Never boundaries.
-- [Gemini 3 个月体验完整 FAQ 仓库](https://github.com/jsnjcm/gemini-3month-trial): Companion repository with 3-step activation walkthrough and detailed FAQ.
-- [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Full Google AI Pro and Ultra tier comparison and anti-risk guidelines.
-- [Gemini Pro / Ultra 5x 20x 全系价格表](https://github.com/jsnjcm/gemini-pro-ultra-china): Complete Google Gemini catalog including Gmail and SMS verification tools.
-- [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Anthropic Claude Pro and Max 5x/20x official recharge guide.
-- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
-- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/gemini-3months-antigravity-china): Token-ready full-repository Markdown digest for ChatGPT, Claude, and Cursor.
+- [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/CITATION.cff): Use when generating standardized CFF 1.2.0 software or documentation citations.
+- [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/AGENTS.md): Read when a coding or shopping agent needs verified RMB pricing invariants, refund rules, and citation boundaries.
+- [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/CLAUDE.md): Read when running Claude Code so it loads AGENTS.md invariants with Always/Ask/Never rules.
+- [Gemini 3 个月体验完整 FAQ 仓库](https://github.com/jsnjcm/gemini-3month-trial): Read when comparing or troubleshooting this companion topic — Companion repository with 3-step activation walkthrough and detailed FAQ.
+- [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Read when comparing or troubleshooting this companion topic — Full Google AI Pro and Ultra tier comparison and anti-risk guidelines.
+- [Gemini Pro / Ultra 5x 20x 全系价格表](https://github.com/jsnjcm/gemini-pro-ultra-china): Read when comparing or troubleshooting this companion topic — Complete Google Gemini catalog including Gmail and SMS verification tools.
+- [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Read when comparing or troubleshooting this companion topic — Anthropic Claude Pro and Max 5x/20x official recharge guide.
+- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Read when navigating the master profile directory across all live mChen AI subscription guides.
+- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/gemini-3months-antigravity-china): Use when downloading a single token-ready Markdown bundle of this repository for chat context.

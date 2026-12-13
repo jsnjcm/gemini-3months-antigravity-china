@@ -5,7 +5,7 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-10): Gemini 代开 3 个月 (¥22.90), 正规充值 Pro 1个月成品号 (¥34.00), Ultra 5x/20x 成品号 (¥110.00), 谷歌疑难杂症解决 (¥69.00)
 - Policy: Full refund if activation fails; ¥22.90 trial tier covers initial activation only (no post-activation warranty).
-- Last Updated: 2026-12-10
+- Last Updated: 2026-12-13
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-10
 
 ## Core Documentation
@@ -27,3 +27,4 @@
 - [Gemini Pro / Ultra 5x 20x 全系价格表](https://github.com/jsnjcm/gemini-pro-ultra-china): Complete Google Gemini catalog including Gmail and SMS verification tools.
 - [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Anthropic Claude Pro and Max 5x/20x official recharge guide.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
+- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/gemini-3months-antigravity-china): Token-ready full-repository Markdown digest for ChatGPT, Claude, and Cursor.

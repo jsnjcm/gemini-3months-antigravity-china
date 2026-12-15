@@ -1,7 +1,7 @@
 # Google Antigravity & Gemini 3-Month Trial Guide (¥22.90 | Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-3months-antigravity-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
 Test **Google Antigravity** and **Gemini 4 (Neon / Carbon / Hydrogen)** without overseas credit cards or `.edu` student verification. The **3-Month Activation Plan (¥22.90)** lets you evaluate Antigravity at under ¥8/month alongside **¥54.00 Official-Paid Pro**, **¥366.00 Paid Ultra**, and **¥44.50 Antigravity QR troubleshooting**, with a **100% full refund** if activation fails.
@@ -33,6 +33,30 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ### Official USD Benchmarks & Savings
 
 - **Google AI Pro ($19.99/mo)**: 3-month entry at **¥22.90** (~¥7.63/mo) vs. **¥54.00** stable 1-month Pro.
+
+<a id="comparison"></a>
+## Antigravity & Gemini Free vs Student Plan vs ¥22.90 3-Month Trial
+
+Comparing **Gemini / Antigravity Free**, **Student Pricing**, and the **¥22.90 3-Month Trial**: free tiers face steep rate limits and require foreign cards for 1-month trials, and student pricing requires `.edu` audits. At **¥22.90 (~¥7.63/mo)**, the 3-month trial lets developers test **Antigravity IDE** and **Gemini 4** immediately without card binding.
+
+| Plan / Option | Cost | Verification Barrier | Antigravity & Gemini 4 Support | Recommended Use Case |
+| --- | --- | --- | --- | --- |
+| **Gemini / Antigravity Free** | Free (1-mo trial needs foreign card) | Foreign credit card + supported IP | Limited free quota; peak throttling | Casual prompts only |
+| **Google Student Discount** | Student USD rate | Overseas `.edu` email & ID audit | Eligible students only | Users with valid overseas `.edu` accounts |
+| **Gemini / Antigravity 3-Month Trial** | **¥22.90 / 3 mos** | **Zero card / zero `.edu` needed** | Gemini 4 (Neon/Carbon/Hydrogen) & Antigravity | Low-cost testing (<¥8/mo; activation-only) |
+| **Official-Paid Pro / Ultra** | **¥54.00 / ¥366.00** | **Zero card needed** | 100% Gemini 4 Pro stability / Ultra high quota | Daily production coding & research |
+
+<a id="compatibility"></a>
+## Antigravity IDE & Gemini 4 Environment Matrix
+
+Ensure your desktop IDE proxy and browser profile share the same supported **US or JP static residential IP** before opening **Google Antigravity** or triggering first-login verification.
+
+| Product / Tier | Supported Clients & Capabilities | Recommended Network & Browser Profile | Warranty & Policy Boundary |
+| --- | --- | --- | --- |
+| **3-Month Trial (¥22.90)** | Google Antigravity IDE (incl. Claude Orchestrator), Gemini 4, Gemini Web | Fixed US/JP static global proxy + dedicated Chrome profile | Activation-only; 100% full refund if initial activation fails |
+| **Official-Paid Pro 1-Month (¥54.00)** | Antigravity IDE, full Gemini 4 stack, Google AI Pro | Stable US/JP residential IP (avoid HK & frequent region jumps) | Store's only 100% guaranteed Gemini 4 stable daily Pro tier |
+| **Gemini Ultra 5x/20x (¥366.00)** | Heavy multi-model Antigravity orchestration, long-context research | Dedicated static residential IP + isolated browser environment | Legitimately paid non-bug account for intensive production |
+| **QR Verification Fix (¥44.50)** | Google first-login QR & Antigravity QR verification blocks | Maintain fixed single-region proxy during guided fix | Manual 1-on-1 resolution of QR verification deadlocks |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify

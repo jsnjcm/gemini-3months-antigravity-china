@@ -25,10 +25,10 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
-| Gemini / Antigravity 3-Month Trial | **¥22.90** | Auto-Delivery | Supports Gemini 4 (Neon/Carbon/Hydrogen); activation-only (no post-activation warranty); refund on failure | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) |
-| Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | Official recharge; 100% Gemini 4 compatible for stable daily use | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
-| Gemini Ultra 5x / 20x Dedicated Account | **¥366.00** | Auto-Delivery | Paid non-bug account with ultra-high quota | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
-| Google / Antigravity QR Verification Fix | **¥44.50** | Manual Service | Resolves Google first-login and Antigravity QR verification issues | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
+| Gemini / Antigravity 3-Month Trial | **¥22.90** | Auto-Delivery | Supports Gemini 4 (Neon/Carbon/Hydrogen); activation-only (no post-activation warranty); refund on failure | [Order Gemini / Antigravity 3-Month Trial](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) |
+| Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | Official recharge; 100% Gemini 4 compatible for stable daily use | [Order Gemini Official-Paid Pro 1-Month Account](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
+| Gemini Ultra 5x / 20x Dedicated Account | **¥366.00** | Auto-Delivery | Paid non-bug account with ultra-high quota | [Order Gemini Ultra 5x / 20x Dedicated Account](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
+| Google / Antigravity QR Verification Fix | **¥44.50** | Manual Service | Resolves Google first-login and Antigravity QR verification issues | [Order Google / Antigravity QR Verification Fix](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
 
 ### Official USD Benchmarks & Savings
 

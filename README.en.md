@@ -1,10 +1,10 @@
 # Google Antigravity & Gemini 3-Month Trial Guide (¥22.90 | Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-16T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-3months-antigravity-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
+> **Last Updated**: 2026-12-16T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-3months-antigravity-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
-Test **Google Antigravity** and **Gemini 4 (Neon / Carbon / Hydrogen)** without overseas credit cards or `.edu` student verification. The **3-Month Activation Plan (¥22.90)** lets you evaluate Antigravity at under ¥8/month alongside **¥54.00 Official-Paid Pro**, **¥366.00 Paid Ultra**, and **¥44.50 Antigravity QR troubleshooting**, with a **100% full refund** if activation fails.
+Testing **Google Antigravity IDE** and **Gemini 4 (Neon / Carbon / Hydrogen)** from China is often blocked by foreign card declines and `.edu` student checks. The **3-Month Antigravity & Gemini Activation Plan (¥22.90, under ¥8/month)** provides low-cost entry via Alipay or WeChat Pay alongside **¥54.00 Official-Paid Pro**, **¥366.00 Paid Ultra**, and **¥44.50 Antigravity QR Support**. Run our pre-login `cdn-cgi/trace` check to lock a clean US/JP static residential IP in global proxy mode before opening Antigravity. The **¥22.90** trial covers initial activation only without drop replacement, and failed activations receive a **100% full refund** (10% fee on buyer-error unused returns).
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope

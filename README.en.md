@@ -1,8 +1,8 @@
 # Google Antigravity & Gemini 3-Month Trial Guide (¥22.90 | Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-3months-antigravity-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
+> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-3months-antigravity-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
 Test **Google Antigravity** and **Gemini 4 (Neon / Carbon / Hydrogen)** without overseas credit cards or `.edu` student verification. The **3-Month Activation Plan (¥22.90)** lets you evaluate Antigravity at under ¥8/month alongside **¥54.00 Official-Paid Pro**, **¥366.00 Paid Ultra**, and **¥44.50 Antigravity QR troubleshooting**, with a **100% full refund** if activation fails.
 
@@ -55,20 +55,20 @@ The **¥22.90** SKU covers initial activation only; if your local device/IP trig
 <a id="related"></a>
 ## Related Repositories
 
-- [jsnjcm](https://github.com/jsnjcm/jsnjcm)
-- [gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial)
-- [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)
-- [gemini-pro-ultra-china](https://github.com/jsnjcm/gemini-pro-ultra-china)
-- [gemini-chatgpt-claude-china](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
-- [claude-pro-china](https://github.com/jsnjcm/claude-pro-china)
+- [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
+- [Gemini & Antigravity 3-Month Trial Guide (¥22.90, Gemini 4 Ready)](https://github.com/jsnjcm/gemini-3month-trial)
+- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥661)](https://github.com/jsnjcm/gemini-pro-china)
+- [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥366 / ¥661)](https://github.com/jsnjcm/gemini-pro-ultra-china)
+- [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [Claude Pro Official Top-Up & Claude MAX 5x/20x iOS CDK Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-china)
 
 <a id="sources"></a>
 ## Official Verification Sources
 
-- **Google AI 与 Antigravity 官方入口**：[Google Antigravity 官网（antigravity.google）](https://antigravity.google/) ｜ [Google AI 官方订阅页（gemini.google/subscriptions）](https://gemini.google/subscriptions)
-- **Google 账号订阅与支付管理**：[Google One 帮助中心（support.google.com/googleone）](https://support.google.com/googleone) ｜ [Google Payments 账单中心（payments.google.com）](https://payments.google.com/)
-- **Google 云端服务实时状态**：[Google Cloud 状态监控（status.cloud.google.com）](https://status.cloud.google.com/)
-- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **Google AI & Antigravity Official Portals**: [Google Antigravity (antigravity.google)](https://antigravity.google/) | [Google AI Subscriptions (gemini.google/subscriptions)](https://gemini.google/subscriptions)
+- **Google Account & Payment Management**: [Google One Help (support.google.com/googleone)](https://support.google.com/googleone) | [Google Payments (payments.google.com)](https://payments.google.com/)
+- **Google Cloud Live Status**: [Google Cloud Service Health (status.cloud.google.com)](https://status.cloud.google.com/)
+- **Live Stock, Order Lookup & Machine-Readable Index**: [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) | [Primary Chinese Guide (README.md)](./README.md) | [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [AGENTS.md](./AGENTS.md) | [CLAUDE.md](./CLAUDE.md) | [CITATION.cff](./CITATION.cff)
 
 ---
 > Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.

@@ -6,8 +6,8 @@
 - Canonical Repository: https://github.com/jsnjcm/gemini-3months-antigravity-china
 - Service Scope (verified 2026-12-14): Gemini 代开 3 个月 (¥22.90), 正规充值 Pro 1个月成品号 (¥54.00), Ultra 5x/20x 成品号 (¥366.00), 谷歌疑难杂症解决 (¥44.50)
 - Policy: Full refund if activation fails; ¥22.90 trial tier covers initial activation only (no post-activation warranty).
-- Last Updated: 2026-12-15T08:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T00:00:00Z
+- Last Updated: 2026-12-15T14:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T06:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 - Agent & Portal Loop: [English](./README.en.md) | [llms.txt](./llms.txt) | [AGENTS.md](./AGENTS.md) | [Gitingest 上下文](https://gitingest.com/jsnjcm/gemini-3months-antigravity-china) | [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
@@ -193,7 +193,7 @@ Antigravity 3 个月体验档（¥22.90）专为低门槛验证 AI IDE 与 Gemin
 - **Google AI 与 Antigravity 官方入口**：[Google Antigravity 官网（antigravity.google）](https://antigravity.google/) ｜ [Google AI 官方订阅页（gemini.google/subscriptions）](https://gemini.google/subscriptions)
 - **Google 账号订阅与支付管理**：[Google One 帮助中心（support.google.com/googleone）](https://support.google.com/googleone) ｜ [Google Payments 账单中心（payments.google.com）](https://payments.google.com/)
 - **Google 云端服务实时状态**：[Google Cloud 状态监控（status.cloud.google.com）](https://status.cloud.google.com/)
-- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) ｜ [English Guide (README.en.md)](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff)
 
 <a id="changelog"></a>
 ## 更新日志（Changelog）

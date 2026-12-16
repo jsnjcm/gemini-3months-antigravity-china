@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-16): Gemini 代开 3 个月 (¥22.90), 正规充值 Pro 1个月成品号 (¥54.00), Ultra 5x/20x 成品号 (¥366.00), 谷歌疑难杂症解决 (¥44.50)
 - Policy: Full refund if activation fails; ¥22.90 trial tier covers initial activation only (no post-activation warranty).
-- Last Updated: 2026-12-16T08:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T00:00:00Z
+- Last Updated: 2026-12-16T19:50:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T11:50:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
@@ -29,3 +29,4 @@
 - [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Read when comparing or troubleshooting this companion topic — Anthropic Claude Pro and Max 5x/20x official recharge guide.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Read when navigating the master profile directory across all live mChen AI subscription guides.
 - [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/gemini-3months-antigravity-china): Use when downloading a single token-ready Markdown bundle of this repository for chat context.
+- [GitMCP Live MCP Endpoint](https://gitmcp.io/jsnjcm/gemini-3months-antigravity-china): Use when connecting Cursor, Claude Code, or Windsurf directly to this repository's live docs via MCP.

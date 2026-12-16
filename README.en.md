@@ -34,6 +34,7 @@ All four Google Antigravity and Gemini 4 SKUs below reflect live mchenhub.me Ali
 | Gemini Ultra 5x / 20x Dedicated Account | **¥366.00** | Auto-Delivery | Paid non-bug account with ultra-high quota | [Order Gemini Ultra 5x / 20x Dedicated Account](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
 | Google / Antigravity QR Verification Fix | **¥44.50** | Manual Service | Resolves Google first-login and Antigravity QR verification issues | [Order Google / Antigravity QR Verification Fix](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Benchmarked on 2026-12-16 against Google AI Pro ($19.99/mo, ~¥145/mo or ~¥435/3 mos), the ¥22.90 3-Month Trial (~¥7.63/mo) cuts initial testing cost by ~95% without `.edu` audits, while ¥54.00 Official-Paid Pro (~63% savings) provides stable daily Gemini 4 and Antigravity IDE access.
@@ -78,10 +79,12 @@ Getting started with Google Antigravity and Gemini 4 on mchenhub.me takes three 
 
 Verified on 2026-12-16, these two troubleshooting answers solve the highest-frequency Antigravity IDE and Gemini 4 onboarding errors in mainland China: Google regional-unavailability blocks (`loc=HK`/`loc=CN`) resolved via `cdn-cgi/trace`, and first-login QR verification deadlocks covered by the ¥44.50 manual resolution service (`item/629`).
 
+<a id="faq-region-unavailable"></a>
 ### Why am I seeing 'This offer is not available in your region'?
 
 Google displays 'This offer is not available in your region' when traffic leaks through Hong Kong (`loc=HK`), mainland China (`loc=CN`), or flagged datacenter VPNs. Verified on 2026-12-16: run `cdn-cgi/trace` to enforce `loc=US` or `loc=JP` with `warp=off` in global mode before activation.
 
+<a id="faq-qr-warranty"></a>
 ### Is Antigravity QR login blocking covered?
 
 Verified on 2026-12-16, the ¥22.90 3-Month Trial guarantees initial activation (100% full refund on activation failure), excluding later local-device QR locks. If your browser or Antigravity IDE triggers QR verification stalls, purchase the ¥44.50 manual QR Fix for 1-on-1 recovery.

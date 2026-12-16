@@ -37,6 +37,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 | --- | --- | --- | --- | --- |
 | Gemini 代开 3 个月 | **¥22.90** | 自动发货 | **3 个月一杯奶茶钱**，可用 **Gemini 4（Neon / Carbon / Hydrogen）**，性价比尝鲜与试错首选；**开通不成功退款**；注意：活动低价体验款，**仅负责开通，后续风险未知，掉了无售后** | [立即下单 Gemini 代开 3 个月（¥22.90）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china) |
 
+<a id="stable-antigravity-options"></a>
 ### 如果你需要更稳、带质保或需要反重力扫码协助
 
 除 **Antigravity 3 个月体验（¥22.90）** 外，需要长期稳定售后、更高配额或解决首登验证的用户可直接衔接 **Google AI Pro（¥54.00）**、**Ultra（¥366 / ¥661）** 与 **¥44.50 扫码排查** 配套方案：
@@ -47,6 +48,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 | Gemini Ultra 5x / 20x 成品账号 | **¥366.00** | 实付非 Bug 号，超高额度 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
 | 谷歌疑难杂症解决（首登扫码/反重力扫码） | **¥44.50** | 专治谷歌首登扫码与反重力（Antigravity）扫码难题 | [查看并购买 谷歌疑难杂症解决（首登扫码/反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
 
+<a id="official-benchmarks"></a>
 ### 官方定价基准与参考来源
 
 对照 [Google AI 官方订阅页（gemini.google/subscriptions）](https://gemini.google/subscriptions) 于 **2026-12-16** 核验的美元基准（按 1 USD ≈ 7.25 RMB 折算），**¥22.90** 体验档及 **¥54.00 Pro** 较官方直付节省约 63%–94%：
@@ -108,6 +110,7 @@ flowchart LR
 - **11 位以上联系方式防漏单**：游客下单时请填入不少于 11 位的手机号或长口令，避免他人撞库提取自动发货信息。
 - **Antigravity + Gemini 4 节点规范**：启动反重力桌面端与 Claude Orchestrator 编排前，务必用全局代理锁定单一美区静态住宅 IP 并隔离独立浏览器配置文件。
 
+<a id="howto-steps"></a>
 ### Antigravity 3 个月体验下单与激活步骤
 
 激活 Gemini / Antigravity 3 个月体验（¥22.90）按「核验美区静态代理并填写 11 位手机号下单 → 站内订单查询提卡与 2FA 取码 → 独立 Chrome Profile 首登验证」三步完成，初始开通失败全额退款。
@@ -142,14 +145,17 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 > **核心定义与排查结论**：谷歌反重力 Antigravity 与 Gemini 4 三个月体验档（¥22.90）针对国内低门槛试错设计，报错 `Your country is not supported` 或扫码卡住需配合美/日静态住宅全局代理处理。该体验档仅保首次开通（失败全额退款），需要后续售后请选 ¥54.00 正规 Pro 或 ¥366.00 Ultra。
 
+<a id="faq-country-not-supported"></a>
 ### 提示 "Your country is not supported" 或无法激活 Antigravity 怎么办？
 
 在谷歌反重力（Antigravity）或 Google AI 页面看到 `"Your country is not supported"` 时，通常是当前账号区服不受支持或代理规则模式漏出本地流量。请开启全局美区静态代理并清理缓存；若不想折腾海外卡或 `.edu` 认证，可直接选择 **Gemini 代开 3 个月（¥22.90）**，开通不成功全额退款。
 
+<a id="faq-qr-login-failure"></a>
 ### 遇到谷歌首登扫码或 Antigravity 扫码验证失败怎么解决？
 
 使用低成本账号或新环境登录 Antigravity 时若反复弹出二维码验证或手机收不到验证码，切勿短时间连续尝试导致风控升级。应先固定单一设备与干净美区住宅 IP，必要时搭配 **谷歌疑难杂症解决（¥44.50）** 人工排查首登与反重力扫码验证。
 
+<a id="faq-activation-only-boundary"></a>
 ### 为什么 ¥22.90 三个月体验档标注「仅开通，掉了无售后」？
 
 **Gemini 代开 3 个月（¥22.90）** 折合每月不到 ¥8，专为低成本试水 Gemini 4（Neon / Carbon / Hydrogen）与 Antigravity 设计：如因店铺或渠道原因开通失败 100% 全额退款，但开通后受官方策略波动影响不提供后续掉线补号；需要长期稳定主力保障请选择 **¥54 正规充值 Pro** 或 **¥366 实付 Ultra**。

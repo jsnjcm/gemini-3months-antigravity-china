@@ -1,7 +1,7 @@
 # Google Antigravity & Gemini 3-Month Trial Guide (¥22.90 | Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-16T19:50:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-16T20:15:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-3months-antigravity-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-3months-antigravity-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-3months-antigravity-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
 Testing **Google Antigravity IDE** and **Gemini 4 (Neon / Carbon / Hydrogen)** from China is often blocked by foreign card declines and `.edu` student checks. The **3-Month Antigravity & Gemini Activation Plan (¥22.90, under ¥8/month)** provides low-cost entry via Alipay or WeChat Pay alongside **¥54.00 Official-Paid Pro**, **¥366.00 Paid Ultra**, and **¥44.50 Antigravity QR Support**. Run our pre-login `cdn-cgi/trace` check to lock a clean US/JP static residential IP in global proxy mode before opening Antigravity. The **¥22.90** trial covers initial activation only without drop replacement, and failed activations receive a **100% full refund** (10% fee on buyer-error unused returns).

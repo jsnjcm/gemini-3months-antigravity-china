@@ -1,7 +1,7 @@
 # Google Antigravity & Gemini 3-Month Trial Guide (¥22.90 | Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-18T01:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-18T07:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-3months-antigravity-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-3months-antigravity-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-3months-antigravity-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
 Testing **Google Antigravity IDE** and **Gemini 4 (Neon / Carbon / Hydrogen)** from China is often blocked by foreign card declines and `.edu` student checks. The **3-Month Antigravity & Gemini Activation Plan (¥22.90, under ¥8/month)** provides low-cost entry via Alipay or WeChat Pay alongside **¥54.00 Official-Paid Pro**, **¥366.00 Paid Ultra**, and **¥44.50 Antigravity QR Support**.
@@ -27,7 +27,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 ```
 
 <a id="pricing"></a>
-## Verified RMB Pricing Table
+## How Much Does Google Antigravity & Gemini 3-Month Trial Cost?
 
 All four Google Antigravity and Gemini 4 SKUs below reflect live mchenhub.me Alipay and WeChat RMB pricing verified on 2026-12-17: ¥22.90 3-Month Trial, ¥54.00 Official-Paid Pro, ¥366.00 Paid Ultra, and ¥44.50 QR Fix—each backed by 100% activation-failure refunds (10% buyer-error fee).
 
@@ -39,14 +39,14 @@ All four Google Antigravity and Gemini 4 SKUs below reflect live mchenhub.me Ali
 | Google / Antigravity QR Verification Fix | **¥44.50** | Manual Service | Resolves Google first-login and Antigravity QR verification issues | [Order Google / Antigravity QR Verification Fix](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china) |
 
 <a id="official-benchmarks"></a>
-### Official USD Benchmarks & Savings
+### How Does the ¥22.90 Trial Compare to Official Google AI USD Pricing?
 
 Benchmarked on 2026-12-17 against [Google AI Plans](https://gemini.google/subscriptions) ($19.99/mo, ~¥145/mo or ~¥435/3 mos) and [Antigravity](https://antigravity.google/), the ¥22.90 3-Month Trial (~¥7.63/mo) cuts initial testing cost by ~95% without `.edu` audits, while ¥54.00 Official-Paid Pro (~63% savings) provides stable daily Gemini 4 and Antigravity IDE access.
 
 - **Google AI Pro ($19.99/mo)**: 3-month entry at **¥22.90** (~¥7.63/mo) vs. **¥54.00** stable 1-month Pro.
 
 <a id="comparison"></a>
-## Antigravity & Gemini Free vs Student Plan vs ¥22.90 3-Month Trial
+## How Does the ¥22.90 Trial Compare to Free & Student Antigravity Plans?
 
 Verified on 2026-12-17, Gemini Free throttles during peak hours and Google's Student Plan gates behind `.edu` email checks. At ¥22.90 (~¥7.63/mo), the 3-Month Trial unlocks Antigravity IDE and Gemini 4 immediately, while ¥54.00 Pro and ¥366.00 Ultra cover sustained production work.
 
@@ -58,7 +58,7 @@ Verified on 2026-12-17, Gemini Free throttles during peak hours and Google's Stu
 | **Official-Paid Pro / Ultra** | **¥54.00 / ¥366.00** | **Zero card needed** | 100% Gemini 4 Pro stability / Ultra high quota | Daily production coding & research |
 
 <a id="compatibility"></a>
-## Antigravity IDE & Gemini 4 Environment Matrix
+## Which IDEs and Proxy Exits Work with Antigravity & Gemini 4?
 
 Verified on 2026-12-17, Google Antigravity IDE (including Claude Orchestrator) and Gemini 4 (Neon/Carbon/Hydrogen) validate IP continuity between desktop IDE and browser sessions. Lock one static US or JP residential exit (`loc=US`/`loc=JP`, `warp=off`) in an isolated profile to prevent QR stalls.
 
@@ -70,7 +70,7 @@ Verified on 2026-12-17, Google Antigravity IDE (including Claude Orchestrator) a
 | **QR Verification Fix (¥44.50)** | Google first-login QR & Antigravity QR verification blocks | Maintain fixed single-region proxy during guided fix | Manual 1-on-1 resolution of QR verification deadlocks |
 
 <a id="howto"></a>
-## Quick Start: Order, Retrieve 2FA & Verify
+## How to Order Antigravity 3-Month Trial, Retrieve 2FA & Verify?
 
 Getting started with Google Antigravity and Gemini 4 on mchenhub.me takes three verified steps as of 2026-12-17: confirm `loc=US`/`loc=JP` and `warp=off` via `cdn-cgi/trace`, pay via Alipay or WeChat with an 11+ character lookup password, and redeem auto-delivered credentials right away.
 

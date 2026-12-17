@@ -1,7 +1,7 @@
 # Google Antigravity & Gemini 3-Month Trial Guide (¥22.90 | Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-17T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-17T13:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-3months-antigravity-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-3months-antigravity-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-3months-antigravity-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
 
 Testing **Google Antigravity IDE** and **Gemini 4 (Neon / Carbon / Hydrogen)** from China is often blocked by foreign card declines and `.edu` student checks. The **3-Month Antigravity & Gemini Activation Plan (¥22.90, under ¥8/month)** provides low-cost entry via Alipay or WeChat Pay alongside **¥54.00 Official-Paid Pro**, **¥366.00 Paid Ultra**, and **¥44.50 Antigravity QR Support**. Run our pre-login `cdn-cgi/trace` check to lock a clean US/JP static residential IP in global proxy mode before opening Antigravity. The **¥22.90** trial covers initial activation only without drop replacement, and failed activations receive a **100% full refund** (10% fee on buyer-error unused returns).
@@ -97,6 +97,8 @@ Verified on 2026-12-17, the ¥22.90 3-Month Trial guarantees initial activation 
 ## Related Repositories
 
 Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-17) for side-by-side RMB pricing from ¥12.00 to ¥3,066.00, static proxy isolation checklists, and vendor-specific troubleshooting covering OpenAI ChatGPT, Anthropic Claude, Google Gemini and Antigravity, Grok/Cursor, HeyGen, Muse AI, and YouTube Premium.
+
+> 🔥 **Featured Ready-to-Use Finished Account**: [**Muse AI Finished Account (10/300B Quota)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · **24/7 Auto-Delivery** · **7,700+ Orders Fulfilled** · In-site 2FA Generator & **1-Hour Post-Delivery First-Login Warranty** (100% full refund on delivery/login failure) | [View Muse AI Account Guide](https://github.com/jsnjcm/muse-ai-account)
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [Gemini & Antigravity 3-Month Trial Guide (¥22.90, Gemini 4 Ready)](https://github.com/jsnjcm/gemini-3month-trial)

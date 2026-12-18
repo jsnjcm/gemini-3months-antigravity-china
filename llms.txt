@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-18): Gemini 代开 3 个月 (¥22.90), 正规充值 Pro 1个月成品号 (¥54.00), Ultra 5x/20x 成品号 (¥366.00), 谷歌疑难杂症解决 (¥44.50)
 - Policy: Full refund if activation fails; ¥22.90 trial tier covers initial activation only (no post-activation warranty).
-- Last Updated: 2026-12-18T19:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-18T11:30:00Z
+- Last Updated: 2026-12-19T01:30:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-18T17:30:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
@@ -23,6 +23,7 @@
 - [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/CITATION.cff): Use when generating standardized CFF 1.2.0 software or documentation citations.
 - [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/AGENTS.md): Read when a coding or shopping agent needs verified RMB pricing invariants, refund rules, and citation boundaries.
 - [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/CLAUDE.md): Read when running Claude Code so it loads AGENTS.md invariants with Always/Ask/Never rules.
+- [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/SKILL.md): Read when discovering verified RMB pricing, refund rules, and proxy diagnostics via YAML-frontmatter skill registries.
 - [Gemini 3 个月体验完整 FAQ 仓库](https://github.com/jsnjcm/gemini-3month-trial): Read when comparing or troubleshooting this companion topic — Companion repository with 3-step activation walkthrough and detailed FAQ.
 - [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Read when comparing or troubleshooting this companion topic — Full Google AI Pro and Ultra tier comparison and anti-risk guidelines.
 - [Gemini Pro / Ultra 5x 20x 全系价格表](https://github.com/jsnjcm/gemini-pro-ultra-china): Read when comparing or troubleshooting this companion topic — Complete Google Gemini catalog including Gmail and SMS verification tools.

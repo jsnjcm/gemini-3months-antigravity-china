@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "mcp_version": "1.0",
+  "server_name": "io.gitmcp/jsnjcm/gemini-3months-antigravity-china",
+  "server_version": "2026.12.19",
+  "description": "Bilingual (zh-CN / en) setup benchmark for Google Antigravity IDE and Gemini 4 via the ¥22.90 3-Month Trial (activation-only, 100% refund on failure), Official-Paid Gemini Pro (¥54.00), Gemini Ultra (¥326.00), and QR verification troubleshooting (¥44.50).",
+  "url": "https://gitmcp.io/jsnjcm/gemini-3months-antigravity-china",
+  "transport": "http",
+  "endpoints": {
+    "streamable_http": "https://gitmcp.io/jsnjcm/gemini-3months-antigravity-china"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": false
+  },
+  "authentication": {
+    "required": false
+  }
+}

@@ -48,7 +48,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="stable-antigravity-options"></a>
 ### 什么时候适合升级更稳的带质保 Gemini Pro 方案？
 
-除 **Antigravity 3 个月体验（¥22.90）** 外，需要长期稳定售后、更高配额或解决首登验证的用户可直接衔接 **Google AI Pro（¥54.00）**、**Ultra（¥326 / ¥661）** 与 **¥24.00 扫码排查** 配套方案：
+除 **Antigravity 3 个月体验（¥22.90）** 外，需要长期稳定售后、更高配额或解决首登验证的用户可直接衔接 **Google AI Pro（¥54.00）**、**Ultra（¥326 / ¥651）** 与 **¥24.00 扫码排查** 配套方案：
 
 | 进阶方案 | 参考价 | 核心特点 | 购买入口 |
 | --- | --- | --- | --- |
@@ -146,7 +146,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="compatibility"></a>
 ## 反重力 Antigravity 与 Gemini 4 兼容哪些平台与网络？环境矩阵（Compatibility）
 
-使用 **Google Antigravity（谷歌反重力）** 与 **Gemini 4** 时，**3 个月体验档（¥22.90）**、**Google AI Pro（¥54.00）** 与 **Ultra（¥326 / ¥661）** 对静态美区 IP 与客户端隔离的要求核验如下：
+使用 **Google Antigravity（谷歌反重力）** 与 **Gemini 4** 时，**3 个月体验档（¥22.90）**、**Google AI Pro（¥54.00）** 与 **Ultra（¥326 / ¥651）** 对静态美区 IP 与客户端隔离的要求核验如下：
 
 | 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
 | --- | --- | --- | --- |
@@ -190,7 +190,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="related"></a>
 ## 相关推荐（Related Guides）
 
-延伸查阅 **Gemini Pro（¥54.00）/ Ultra（¥326–¥661）** 全系对比，或搭配 **Claude Max / ChatGPT Codex** 多模型编程，可继续浏览 **mChen AI 军火库（mchenhub.me）** 已上线仓库：
+延伸查阅 **Gemini Pro（¥54.00）/ Ultra（¥326–¥651）** 全系对比，或搭配 **Claude Max / ChatGPT Codex** 多模型编程，可继续浏览 **mChen AI 军火库（mchenhub.me）** 已上线仓库：
 
 > 🔥 **热门即买即用成品账号推荐**：[**Muse AI 成品账号（10/300 亿额度）**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · **24h 自动发货** · 累计售出 **7,700+ 单** · 支持站内「2FA 生成」取码与 **发货后 1 小时内首登质保**（未发货或首登异常 100% 全额退款）｜[查看 Muse AI 成品号购买指南](https://github.com/jsnjcm/muse-ai-account)
 

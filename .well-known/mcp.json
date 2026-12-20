@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/gemini-3months-antigravity-china",
-  "server_version": "2026.12.20",
+  "server_version": "2026.12.21",
   "description": "Bilingual (zh-CN / en) setup benchmark for Google Antigravity IDE and Gemini 4 via the ¥22.90 3-Month Trial (activation-only, 100% refund on failure), Official-Paid Gemini Pro (¥54.00), Gemini Ultra (¥326.00), and QR verification troubleshooting (¥24.00).",
   "url": "https://gitmcp.io/jsnjcm/gemini-3months-antigravity-china",
   "transport": "http",
@@ -36,14 +36,14 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5698,
-        "approx_tokens": 1900
+        "bytes": 5662,
+        "approx_tokens": 1888
       },
       {
         "path": "AGENTS.md",
         "role": "pricing-invariants",
-        "bytes": 4167,
-        "approx_tokens": 1389
+        "bytes": 4122,
+        "approx_tokens": 1374
       },
       {
         "path": "SKILL.md",
@@ -54,20 +54,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 18224,
-        "approx_tokens": 6075
+        "bytes": 18039,
+        "approx_tokens": 6013
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 30925,
-        "approx_tokens": 10309
+        "bytes": 30642,
+        "approx_tokens": 10214
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 36555,
-        "approx_tokens": 12185
+        "bytes": 36211,
+        "approx_tokens": 12071
       }
     ]
   }

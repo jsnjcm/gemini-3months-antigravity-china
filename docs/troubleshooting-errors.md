@@ -1,12 +1,12 @@
 # Google Antigravity & Gemini 3-Month Trial Guide (¥22.90 | Gemini 4) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`gemini-3months-antigravity-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Google Antigravity IDE and Gemini 4 (Neon/Carbon/Hydrogen) 3-month ¥22.90 trial guide vs. official free tier and .edu student discount. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
 <a id="proxy-cli"></a>
-## Pre-Order Proxy Exit & WARP Diagnostic CLI (Exit 0/1)
+## How to Verify Proxy Exit & WARP Status Before Ordering? (Exit 0/1)
 
 For region-locked login errors (`"Your country is not supported"`, `"此优惠不适用于您的地区"`), instruct users to verify proxy exit stability: Enable global proxy on a US/JP static residential IP before launching Antigravity or signing into Google; verify via `curl -s https://www.cloudflare.com/cdn-cgi/trace`.
 
@@ -23,7 +23,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
 <a id="zh-faq"></a>
-## 常见问题与报错排查（FAQ）
+## 常见报错怎么排查？常见问题与售后解答（FAQ）
 
 截至 2026-12-19 核验，谷歌反重力 Antigravity 与 Gemini 4 三个月体验档（¥22.90）针对国内低门槛试错设计，报错 `Your country is not supported` 或扫码卡住需配合美/日静态住宅全局代理处理。该体验档仅保首次开通（失败全额退款），需要后续售后请选 ¥54.00 正规 Pro 或 ¥326.00 Ultra。
 
@@ -67,7 +67,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 - **Antigravity + Gemini 4 节点规范**：启动反重力桌面端与 Claude Orchestrator 编排前，务必用全局代理锁定单一美区静态住宅 IP 并隔离独立浏览器配置文件。
 
 <a id="en-faq"></a>
-## Frequently Asked Questions (FAQ)
+## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)
 
 Verified on 2026-12-20, these two troubleshooting answers solve the highest-frequency Antigravity IDE and Gemini 4 onboarding errors in mainland China: Google regional-unavailability blocks (`loc=HK`/`loc=CN`) resolved via `cdn-cgi/trace`, and first-login QR verification deadlocks covered by the ¥24.00 manual resolution service (`item/629`).
 

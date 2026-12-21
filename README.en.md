@@ -109,8 +109,8 @@ Companion `jsnjcm/*` guides (full benchmarks in [`docs/pricing-comparison.md`](.
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [Gemini & Antigravity 3-Month Trial Guide (¥22.90, Gemini 4 Ready)](https://github.com/jsnjcm/gemini-3month-trial)
-- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥651)](https://github.com/jsnjcm/gemini-pro-china)
-- [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥326 / ¥651)](https://github.com/jsnjcm/gemini-pro-ultra-china)
+- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥656)](https://github.com/jsnjcm/gemini-pro-china)
+- [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥326 / ¥656)](https://github.com/jsnjcm/gemini-pro-ultra-china)
 
 <a id="repo-map"></a>
 ## Repository Map

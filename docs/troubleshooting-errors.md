@@ -47,7 +47,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="zh-compatibility"></a>
 ## 反重力 Antigravity 与 Gemini 4 兼容哪些平台与网络？环境矩阵（Compatibility）
 
-使用 **Google Antigravity（谷歌反重力）** 与 **Gemini 4** 时，**3 个月体验档（¥22.90）**、**Google AI Pro（¥54.00）** 与 **Ultra（¥326 / ¥651）** 对静态美区 IP 与客户端隔离的要求核验如下：
+使用 **Google Antigravity（谷歌反重力）** 与 **Gemini 4** 时，**3 个月体验档（¥22.90）**、**Google AI Pro（¥54.00）** 与 **Ultra（¥326 / ¥656）** 对静态美区 IP 与客户端隔离的要求核验如下：
 
 | 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
 | --- | --- | --- | --- |

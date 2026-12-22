@@ -1,7 +1,7 @@
 # Google Antigravity & Gemini 3-Month Trial Guide (¥22.90 | Gemini 4) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T02:00:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`gemini-3months-antigravity-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Google Antigravity IDE and Gemini 4 (Neon/Carbon/Hydrogen) 3-month ¥22.90 trial guide vs. official free tier and .edu student discount. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china).
 

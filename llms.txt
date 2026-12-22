@@ -5,10 +5,10 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-20): Gemini 代开 3 个月 (¥22.90), 正规充值 Pro 1个月成品号 (¥54.00), Ultra 5x/20x 成品号 (¥326.00), 谷歌疑难杂症解决 (¥24.00)
 - Policy: Full refund if activation fails; ¥22.90 trial tier covers initial activation only (no post-activation warranty).
-- Last Updated: 2026-12-22T19:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T11:30:00Z
+- Last Updated: 2026-12-22T20:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T12:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
-- Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, read-only enabled_tools, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
+- Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, SEP-2640 io.modelcontextprotocol/skills, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
 ## Core Documentation
 
@@ -21,11 +21,14 @@
 - [Gemini 代开 3 个月下单页](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3months-antigravity-china): Use when checking live stock or ordering this exact SKU — Direct product page for the ¥22.90 3-month Gemini 4 trial plan.
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china): Use when checking real-time stock, querying orders, generating 2FA codes, or contacting store support (`mchenhub.me`).
 
+## Skills
+
+- [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/SKILL.md): SEP-2640 progressive playbook (~35-token summary in `.well-known/agent-skills/index.json`); load on demand for verified RMB pricing, refund rules, and `cdn-cgi/trace` proxy checks.
+
 ## Optional
 
 - [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/CITATION.cff): Use when generating standardized CFF 1.2.0 software or documentation citations.
 - [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/AGENTS.md): Read when a coding or shopping agent needs verified RMB pricing invariants, refund rules, and citation boundaries.
-- [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/SKILL.md): Read when discovering verified RMB pricing, refund rules, and proxy diagnostics via YAML-frontmatter skill registries.
 - [Proxy Exit Check Script (examples/check-proxy-exit.sh)](https://raw.githubusercontent.com/jsnjcm/gemini-3months-antigravity-china/main/examples/check-proxy-exit.sh): Run or cite when verifying static overseas IP exit (loc) and warp=off with explicit stdout & Exit 0/1 contracts before checkout or login.
 - [Gemini 3 个月体验完整 FAQ 仓库](https://github.com/jsnjcm/gemini-3month-trial): Read when comparing or troubleshooting this companion topic — Companion repository with 3-step activation walkthrough and detailed FAQ.
 - [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Read when comparing or troubleshooting this companion topic — Full Google AI Pro and Ultra tier comparison and anti-risk guidelines.

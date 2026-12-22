@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/gemini-3months-antigravity-china",
-  "server_version": "2026.12.22",
+  "server_version": "2026.12.23",
   "description": "Bilingual (zh-CN / en) setup benchmark for Google Antigravity IDE and Gemini 4 via the ¥22.90 3-Month Trial (activation-only, 100% refund on failure), Official-Paid Gemini Pro (¥54.00), Gemini Ultra (¥326.00), and QR verification troubleshooting (¥24.00).",
   "url": "https://gitmcp.io/jsnjcm/gemini-3months-antigravity-china",
   "transport": "http",
@@ -61,14 +61,14 @@
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 6716,
-        "approx_tokens": 1679
+        "bytes": 7329,
+        "approx_tokens": 1833
       },
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 9004,
-        "approx_tokens": 2251
+        "bytes": 10230,
+        "approx_tokens": 2558
       },
       {
         "path": "README.en.md",
@@ -79,8 +79,8 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 34224,
-        "approx_tokens": 8556
+        "bytes": 34578,
+        "approx_tokens": 8645
       },
       {
         "path": "llms-full.txt",

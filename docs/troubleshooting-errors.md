@@ -1,7 +1,7 @@
 # Google Antigravity & Gemini 3-Month Trial Guide (¥22.90 | Gemini 4) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3months-antigravity-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`gemini-3months-antigravity-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Google Antigravity IDE and Gemini 4 (Neon/Carbon/Hydrogen) 3-month ¥22.90 trial guide vs. official free tier and .edu student discount. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -19,7 +19,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
 
-**Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
+> [!WARNING]
+> **Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
@@ -70,7 +71,9 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 
 - **3 个月体验档开通失败全额退（开通后掉了无售后）**：**¥22.90 Gemini 代开 3 个月** 如无法完成初始开通，**100% 原路全额退款**；开通成功后因 Google 策略波动掉线不补不退，若希望稳定质保请选 **¥54.00 正规充值 Pro** 或 **¥326.00 实付 Ultra**。买家自身买错商品退单扣除 **10%** 手续费。
 - **24 小时提卡与反重力扫码协助**：下单后可在官网「订单查询」即时提取账号/交付指引；若遇到谷歌首登或 Antigravity 扫码卡住，可搭配 **¥24.00 谷歌疑难杂症解决** 人工处理。
-- **11 位以上联系方式防漏单**：游客下单时请填入不少于 11 位的手机号或长口令，避免他人撞库提取自动发货信息。
+
+> [!TIP]
+> **11 位以上联系方式防漏单**：游客下单时请填入不少于 11 位的手机号或长口令，避免他人撞库提取自动发货信息。
 - **Antigravity + Gemini 4 节点规范**：启动反重力桌面端与 Claude Orchestrator 编排前，务必用全局代理锁定单一美区静态住宅 IP 并隔离独立浏览器配置文件。
 
 <a id="en-faq"></a>
